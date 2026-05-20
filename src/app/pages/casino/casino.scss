@@ -1,0 +1,18 @@
+.container-fluid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 16px;
+  padding: 16px;
+}
+
+.container-fluid > div {
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.container-fluid img {
+  width: 100%;
+  display: block;
+  border-radius: 12px;
+  object-fit: cover;
+}

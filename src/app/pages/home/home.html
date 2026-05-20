@@ -1,0 +1,48 @@
+<div class="data-table-container">
+  <h2>Site Configuration Details</h2>
+    @if(checkLogin){
+    <button type="button" (click)="logout()">Logout</button>
+
+      <select name="balance" id="balance" [(ngModel)]="selectedBal">
+        {{filteredBalance | json}}
+    @for(bal of filteredBalance; track trackBy($index, bal)){
+      <option value="bal?.balance">{{bal?.balance}}</option>
+    }
+  </select>
+  }
+
+
+  
+
+    <table border="1" cellpadding="10" cellspacing="0">
+    <thead>
+      <tr>
+        <th>Setting (Key)</th>
+        <th>Value</th>
+      </tr>
+    </thead>
+    <tbody>
+      <!-- keyvalue pipe object ko loop karne me madad karta hai -->
+      <tr *ngFor="let item of siteData | keyvalue;  let i = index; trackBy: trackByGameUuid">
+        <td><strong>{{ item.key }}</strong></td>
+        <td>{{ item.value }}</td>
+      </tr>
+    </tbody>
+  </table>
+
+
+
+</div>
+
+
+
+            @for(slide of providerList;track slide.provider_code){
+              <table>
+                <tr>
+                  <th>Proders</th>
+                  <td (click)="navigateCasino(slide.provider_code)">
+                    <span>{{slide?.provider_name}}</span>
+                  </td>
+                </tr>
+              </table>
+            }

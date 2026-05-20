@@ -1,0 +1,14 @@
+<!-- <div class="iframe_header" (click)="back()">
+  <img src="images/close.svg" alt="close">
+</div> -->
+
+@if(url){
+  <div class="top_game_space" >
+  
+  <!-- <iframe [src]="url" class="game_ifram"></iframe> -->
+   <iframe frameborder="0"  class="game_ifram" [src]="url" #gameIframe (load)="onIframeLoad(gameIframe)"></iframe>
+  <!-- <button  type="button" aria-label="Close" class="close exitScreen gameClose close" (click)="onExitScreen()">
+          ×
+      </button> -->
+  </div>
+}

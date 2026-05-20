@@ -1,0 +1,7 @@
+<div class="loginform">
+    <form [formGroup]="loginForm">
+        <input type="text" formControlName="user_name" placeholder="username">
+        <input type="text" formControlName="password" placeholder="password">
+        <button type="submit" (click)="submit()">Submit</button>
+    </form>
+</div>

@@ -1,0 +1,14 @@
+<div class="container-fluid">
+    @if(filteredGameList?.length > 0){
+    @for(game of filteredGameList; track $index){
+        <div (click)="launchGame(game)">
+            @if(game.sport_id != "slotgator"){
+                <img src="images/original/{{game.uuid}}.avif" [alt]="game.name">
+            }@else{
+                <img [src]="game.imageUrl" [alt]="game.name">
+            }
+        </div>
+    }
+    }
+
+</div>
